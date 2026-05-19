@@ -1,0 +1,5 @@
+*.log
+logs/*
+!logs/.gitkeep
+.env
+.DS_Store

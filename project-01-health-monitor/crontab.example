@@ -1,0 +1,6 @@
+# 将下面一行加入 crontab（crontab -e）
+# 当前教程使用你的 Windows D 盘项目路径：
+# /mnt/d/ProgramData/Linux_learning
+#
+# 每 5 分钟执行健康检查，输出追加到 logs/health.log
+*/5 * * * * /mnt/d/ProgramData/Linux_learning/project-01-health-monitor/health_check.sh >> /mnt/d/ProgramData/Linux_learning/project-01-health-monitor/logs/health.log 2>&1
